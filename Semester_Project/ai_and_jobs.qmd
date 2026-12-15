@@ -1,0 +1,173 @@
+---
+title: "Is AI Hurting the Jobs College Students Want?"
+execute:
+  warning: false
+  message: false
+---
+
+## Why this topic
+
+A lot of students worry that AI will take their jobs. I hear it often on campus. Many entry-level jobs are made of tasks AI is already good at, like writing, organizing data, answering customer questions, and writing code.
+
+Programming is a good example. For a long time, coding was seen as one of the hardest and safest jobs to get into. Now it's one of the first areas where AI is doing a big part of the work. If that can happen to programming, it can happen to other fields too.
+
+Nobody knows yet which jobs AI will replace and which ones it will only change. But as students, we need to know the job market is going to change. If we keep studying and learn to use these tools, we can keep up. If we ignore them, we can fall behind.
+
+I'm studying Business Analytics, and AI can already write SQL and make charts, so I wanted to see what the data says.
+
+My question: since ChatGPT came out in November 2022, did job postings drop more in the fields where AI is most useful?
+
+## The data
+
+I used three datasets. I found the first one during the Data Search task earlier in the semester. For the other two, I looked for data from big companies or research teams so I could trust it. I also tried BLS and FRED, but I couldn't get them to download in R. All three files I used are CSVs on GitHub, so R reads them straight from the link.
+
+**Indeed job postings.** Indeed's research team counts job postings every day in 47 sectors, starting February 1, 2020. Each row has a date, a sector name, and an index. The index compares postings to February 1, 2020, so 100 means the same as that day and 80 means 20% fewer. There's also a column that says if the number is total postings or only new ones. I use this to measure hiring.
+
+**Microsoft AI scores (2025).** Microsoft looked at about 200,000 Bing Copilot conversations to see what work people use AI for. Each of the 785 jobs in the file has an occupation code, a job title, and a score from 0 to about 0.5. A higher score means people use AI more for that job's tasks.
+
+**GPTs are GPTs (2023).** Researchers from OpenAI and the University of Pennsylvania rated 923 jobs on how much of the work ChatGPT could help with. The file has the occupation code, the job title, and a few versions of the score. I use the main one, `human_rating_beta`. I only use this file to check that the Microsoft score makes sense.
+
+```{r}
+library(tidyverse)
+
+postings_raw <- read_csv("https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/US/job_postings_by_sector_US.csv")
+microsoft_raw <- read_csv("https://raw.githubusercontent.com/microsoft/working-with-ai/main/ai_applicability_scores.csv")
+gpt_raw <- read_csv("https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv")
+```
+
+## How I did it
+
+First I checked if the Microsoft and GPT scores agree. If two different studies rank jobs about the same way, I can trust the score more.
+
+The tricky part was connecting the files. Indeed uses sectors, and the AI files use occupation codes, so there's no column they share. I picked 14 sectors and matched each one by hand to the job that fits it best, like Nursing to Registered Nurses. I picked a mix of office jobs and hands-on jobs.
+
+Then I split the sectors into two groups. If the Microsoft score is 0.25 or higher, the sector is "High AI use". That's about the top quarter of all jobs, and it gave me 7 sectors in each group.
+
+Last, I compared postings on November 30, 2022, the day ChatGPT came out, with the latest day in the data.
+
+## Cleaning the data
+
+Indeed has two numbers for each sector each day. I only need total postings.
+
+```{r}
+postings <- postings_raw |>
+  filter(variable == "total postings") |>
+  select(date, sector = display_name, index = indeed_job_postings_index)
+```
+
+The GPT file uses longer codes, like "15-2051.00". I keep the ones ending in ".00", which is the main job, and cut the code to 7 characters so it matches the Microsoft file. Then I join the two.
+
+```{r}
+microsoft <- microsoft_raw |>
+  select(soc = `SOC Code`, job = title, ai_score = ai_applicability_score)
+
+gpt <- gpt_raw |>
+  filter(str_ends(`O*NET-SOC Code`, ".00")) |>
+  mutate(soc = str_sub(`O*NET-SOC Code`, 1, 7)) |>
+  select(soc, gpt_score = human_rating_beta)
+
+scores <- inner_join(microsoft, gpt, by = "soc")
+```
+
+This is my hand-made list of sectors and jobs, plus the High/Low groups.
+
+```{r}
+sector_soc <- tribble(
+  ~sector,                      ~soc,
+  "Data & Analytics",           "15-2051",  # Data Scientists
+  "Software Development",       "15-1252",  # Software Developers
+  "Marketing",                  "13-1161",  # Market Research Analysts
+  "Customer Service",           "43-4051",  # Customer Service Reps
+  "Accounting",                 "13-2011",  # Accountants
+  "Administrative Assistance",  "43-6014",  # Secretaries
+  "Human Resources",            "13-1071",  # HR Specialists
+  "Media & Communications",     "27-3031",  # Public Relations
+  "Nursing",                    "29-1141",  # Registered Nurses
+  "Construction",               "47-2061",  # Construction Laborers
+  "Mechanical Engineering",     "17-2141",  # Mechanical Engineers
+  "Food Preparation & Service", "35-2014",  # Cooks
+  "Driving",                    "53-3032",  # Truck Drivers
+  "Cleaning & Sanitation",      "37-2011"   # Janitors
+)
+
+sectors <- sector_soc |>
+  left_join(scores, by = "soc") |>
+  mutate(ai_group = if_else(ai_score >= 0.25, "High AI use", "Low AI use"))
+```
+
+Now the before and after for each sector.
+
+```{r}
+before <- postings |>
+  filter(date == "2022-11-30") |>
+  select(sector, before = index)
+
+now <- postings |>
+  filter(date == max(date)) |>
+  select(sector, now = index)
+
+change <- before |>
+  inner_join(now, by = "sector") |>
+  inner_join(sectors, by = "sector") |>
+  mutate(pct_change = (now - before) / before * 100) |>
+  arrange(pct_change)
+```
+
+## Do the two AI scores agree?
+
+```{r}
+ggplot(scores, aes(x = gpt_score, y = ai_score)) +
+  geom_point(alpha = 0.3) +
+  geom_smooth(method = "lm", se = FALSE) +
+  labs(title = "The two AI scores mostly agree",
+       x = "GPT score (2023)", y = "Microsoft score (2024)") +
+  theme_minimal()
+
+cor(scores$ai_score, scores$gpt_score)
+```
+
+They agree pretty well. The correlation is 0.75. The jobs experts expected AI to affect in 2023 are mostly the same jobs people were using Copilot for in 2024. So I felt OK using the Microsoft score for the rest of the project.
+
+## Job postings over time
+
+```{r}
+by_group <- postings |>
+  inner_join(sectors, by = "sector") |>
+  group_by(date, ai_group) |>
+  summarize(index = mean(index))
+
+ggplot(by_group, aes(x = date, y = index, color = ai_group)) +
+  geom_line() +
+  geom_vline(xintercept = as.Date("2022-11-30"), linetype = "dashed") +
+  labs(title = "Job postings by AI group (dashed line = ChatGPT launch)",
+       x = "", y = "Postings (Feb 2020 = 100)", color = "") +
+  theme_minimal() +
+  theme(legend.position = "top")
+```
+
+Both groups went up a lot in 2021 and 2022 as the economy came back from COVID. Both started going down in mid-2022, before ChatGPT came out, so AI can't explain everything. Interest rates went up and a lot of tech companies had layoffs around then too. After the launch, though, the High AI use line falls faster and stays below the other one.
+
+## Which sectors dropped the most?
+
+```{r}
+ggplot(change, aes(x = pct_change, y = reorder(sector, pct_change), fill = ai_group)) +
+  geom_col() +
+  labs(title = "Change in job postings since ChatGPT came out",
+       x = "% change, Nov 2022 to now", y = "", fill = "") +
+  theme_minimal() +
+  theme(legend.position = "top")
+
+change |>
+  group_by(ai_group) |>
+  summarize(avg_change = mean(pct_change))
+```
+
+Every sector has fewer postings now than in November 2022. High AI use sectors dropped about 35% on average, and low AI use sectors about 31%. Data & Analytics, the closest field to my major, dropped the most, about 55%. Media & Communications was second. Software Development, the example I started with, dropped about 43%. Accounting surprised me because it dropped a lot even with a low AI score. Mechanical Engineering did the opposite: high score, almost no change.
+
+## What I take from this
+
+The fear makes sense, but it's not the whole story. Hiring went down in every sector after 2022, even in jobs AI can't do, like construction and nursing. It went down a little more in the jobs where AI is most useful, and Data & Analytics was hit the hardest. With this data I can't tell how much of that is AI and how much is the economy.
+
+What I take from it is that jobs close to AI are getting more competitive. I'd rather learn to use these tools well than ignore them. I also want to focus on things AI isn't good at, like working with people and running projects. That's the direction I want to go anyway.
+
+This project has some limits. I matched each sector to only one job. Job postings are not the same as actual jobs. And the AI scores are from 2023 and 2024, which is already old with how fast AI is changing.

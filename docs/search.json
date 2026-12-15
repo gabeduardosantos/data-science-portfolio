@@ -44,89 +44,165 @@
     ]
   },
   {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
+    "objectID": "Full_Stack/project2.html",
+    "href": "Full_Stack/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Full Stack",
-      "Project 1"
+      "Project 2"
     ]
   },
   {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
+    "objectID": "Competition/project3.html",
+    "href": "Competition/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Competitions",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
       "Project 2"
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "ml.html",
-    "href": "ml.html",
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
+      "Story Telling"
     ]
   },
   {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
+      "Story Telling"
     ]
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "index.html#title-2-header",
+    "href": "index.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Machine Learning",
-      "Project 3"
+      "Project 2"
     ]
   },
   {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
+    "objectID": "cleansing.html",
+    "href": "cleansing.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
+    "objectID": "cleansing.html#title-2-header",
+    "href": "cleansing.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
+      "Story Telling",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
       "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
     ]
   },
   {
@@ -179,166 +255,160 @@
     "text": "Service\n2019 - 2021 Full-time Volunteer Representative, The Church of Jesus Christ of Latter-day Saints, Chile & Brazil"
   },
   {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Machine Learning",
-      "Project 2"
+      "Project 1"
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 3"
+    ]
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
+    "objectID": "ml.html",
+    "href": "ml.html",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Story Telling"
+      "Machine Learning"
     ]
   },
   {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
+    "objectID": "ml.html#title-2-header",
+    "href": "ml.html#title-2-header",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Story Telling"
+      "Machine Learning"
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Exploration",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
       "Project 1"
     ]
   },
   {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Competitions",
-      "Project 3"
+      "Project 2"
     ]
   },
   {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Full Stack",
-      "Project 2"
+      "Project 1"
     ]
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html",
+    "href": "Semester_Project/ai_and_jobs.html",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "",
+    "text": "A lot of students worry that AI will take their jobs. I hear it often on campus. Many entry-level jobs are made of tasks AI is already good at, like writing, organizing data, answering customer questions, and writing code.\nProgramming is a good example. For a long time, coding was seen as one of the hardest and safest jobs to get into. Now it’s one of the first areas where AI is doing a big part of the work. If that can happen to programming, it can happen to other fields too.\nNobody knows yet which jobs AI will replace and which ones it will only change. But as students, we need to know the job market is going to change. If we keep studying and learn to use these tools, we can keep up. If we ignore them, we can fall behind.\nI’m studying Business Analytics, and AI can already write SQL and make charts, so I wanted to see what the data says.\nMy question: since ChatGPT came out in November 2022, did job postings drop more in the fields where AI is most useful?"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#why-this-question",
+    "href": "Semester_Project/ai_and_jobs.html#why-this-question",
+    "title": "Will AI Take Our Jobs?",
+    "section": "",
+    "text": "A lot of college students, including me, are afraid that AI will replace the jobs we are studying for. You hear it in class, see it on LinkedIn, and read about it in the news every week. Most of what we hear are opinions. I wanted to look at the data myself.\nThis project answers three questions:\n\nWhich occupation groups are most exposed to AI?\nHow many US workers are in highly exposed jobs?\nAre better-paid jobs more or less exposed than lower-paid ones?"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#data",
+    "href": "Semester_Project/ai_and_jobs.html#data",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Data",
+    "text": "Data\n\nAI exposure scores for each occupation from the GPTs are GPTs study (2023). 0 means AI can’t help with any of the job’s tasks, 1 means it can help with all of them.\nNumber of workers and median wage for each occupation from BLS (May 2025).\n\n\n\nCode\nlibrary(tidyverse)\nlibrary(readxl)\n\nexposure_raw &lt;- read_csv(\"https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv\")\nbls_raw &lt;- read_excel(\"data/oesm25nat/national_M2025_dl.xlsx\")"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#wrangling",
+    "href": "Semester_Project/ai_and_jobs.html#wrangling",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Wrangling",
+    "text": "Wrangling\nIndeed has two numbers per sector each day (total and new postings), so I keep only total postings.\n\n\nCode\npostings &lt;- postings_raw |&gt;\n  filter(variable == \"total postings\") |&gt;\n  select(date, sector = display_name, index = indeed_job_postings_index)\n\n\nThe two AI datasets use occupation codes (SOC codes). In the GPT file, the first 7 characters of the code are the SOC code, and codes ending in “.00” are the main occupation. Then I join the two scores.\n\n\nCode\nmicrosoft &lt;- microsoft_raw |&gt;\n  select(soc = `SOC Code`, job = title, ai_score = ai_applicability_score)\n\ngpt &lt;- gpt_raw |&gt;\n  filter(str_ends(`O*NET-SOC Code`, \".00\")) |&gt;\n  mutate(soc = str_sub(`O*NET-SOC Code`, 1, 7)) |&gt;\n  select(soc, gpt_score = human_rating_beta)\n\nscores &lt;- inner_join(microsoft, gpt, by = \"soc\")\n\n\nIndeed uses its own sector names instead of SOC codes, so I made a small table that matches 14 sectors to one typical occupation each. I picked a mix of office jobs and hands-on jobs.\n\n\nCode\nsector_soc &lt;- tribble(\n  ~sector,                      ~soc,\n  \"Data & Analytics\",           \"15-2051\",  # Data Scientists\n  \"Software Development\",       \"15-1252\",  # Software Developers\n  \"Marketing\",                  \"13-1161\",  # Market Research Analysts\n  \"Customer Service\",           \"43-4051\",  # Customer Service Representatives\n  \"Accounting\",                 \"13-2011\",  # Accountants and Auditors\n  \"Administrative Assistance\",  \"43-6014\",  # Secretaries and Admin Assistants\n  \"Human Resources\",            \"13-1071\",  # HR Specialists\n  \"Media & Communications\",     \"27-3031\",  # Public Relations Specialists\n  \"Nursing\",                    \"29-1141\",  # Registered Nurses\n  \"Construction\",               \"47-2061\",  # Construction Laborers\n  \"Mechanical Engineering\",     \"17-2141\",  # Mechanical Engineers\n  \"Food Preparation & Service\", \"35-2014\",  # Cooks, Restaurant\n  \"Driving\",                    \"53-3032\",  # Truck Drivers\n  \"Cleaning & Sanitation\",      \"37-2011\"   # Janitors\n)\n\nsectors &lt;- sector_soc |&gt;\n  left_join(scores, by = \"soc\") |&gt;\n  mutate(ai_group = if_else(ai_score &gt;= 0.25, \"High AI use\", \"Low AI use\"))\n\n\nLast, I compare each sector’s postings on the day ChatGPT came out (November 30, 2022) with the most recent day in the data.\n\n\nCode\nchange &lt;- postings |&gt;\n  filter(date == as.Date(\"2022-11-30\") | date == max(date)) |&gt;\n  mutate(period = if_else(date == as.Date(\"2022-11-30\"), \"before\", \"now\")) |&gt;\n  select(sector, period, index) |&gt;\n  pivot_wider(names_from = period, values_from = index) |&gt;\n  mutate(pct_change = (now - before) / before * 100) |&gt;\n  inner_join(sectors, by = \"sector\") |&gt;\n  arrange(pct_change)"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#which-groups-are-most-exposed",
+    "href": "Semester_Project/ai_and_jobs.html#which-groups-are-most-exposed",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Which groups are most exposed?",
+    "text": "Which groups are most exposed?\nI averaged exposure for each major group, weighting by the number of workers, so big occupations count more than tiny ones.\n\n\nShow the code\nby_group &lt;- jobs |&gt;\n  group_by(group) |&gt;\n  summarize(exposure = weighted.mean(exposure, workers),\n            workers = sum(workers)) |&gt;\n  arrange(desc(exposure)) |&gt;\n  mutate(business = group %in% c(\"Business and Financial Operations\",\n                                 \"Computer and Mathematical\"))\n\nggplot(by_group, aes(x = exposure, y = fct_reorder(group, exposure), fill = business)) +\n  geom_col() +\n  scale_fill_manual(values = c(\"TRUE\" = \"#2c7fb8\", \"FALSE\" = \"grey70\")) +\n  labs(title = \"Office and analytical work is the most exposed to AI\",\n       subtitle = \"Share of tasks AI could do or speed up, weighted by workers\",\n       x = \"AI exposure (0 to 1)\", y = NULL,\n       caption = \"Source: Eloundou et al. (2023); BLS OEWS May 2025\") +\n  theme_minimal() +\n  theme(legend.position = \"none\",\n        plot.title = element_text(face = \"bold\", size = 15),\n        plot.title.position = \"plot\",\n        panel.grid.major.y = element_blank(),\n        panel.grid.minor = element_blank())\n\n\n\n\n\n\n\n\n\nComputer and math jobs, business and finance jobs, and office support jobs are at the top, all above 0.5. Hands-on work is at the bottom: building cleaning, construction, food preparation, and repair jobs all score below 0.15. The two blue bars are the groups most business and analytics students are aiming for."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#how-many-workers-are-in-highly-exposed-jobs",
+    "href": "Semester_Project/ai_and_jobs.html#how-many-workers-are-in-highly-exposed-jobs",
+    "title": "Will AI Take Our Jobs?",
+    "section": "How many workers are in highly exposed jobs?",
+    "text": "How many workers are in highly exposed jobs?\n\n\nShow the code\nby_level &lt;- jobs |&gt;\n  group_by(level) |&gt;\n  summarize(occupations = n(),\n            workers = sum(workers) / 1e6,\n            median_wage = median(wage, na.rm = TRUE))\n\nggplot(by_level, aes(x = level, y = workers, fill = level)) +\n  geom_col(width = 0.6) +\n  geom_text(aes(label = paste0(round(workers, 1), \"M\")), vjust = -0.5, size = 5) +\n  scale_y_continuous(expand = expansion(mult = c(0, 0.1))) +\n  scale_fill_manual(values = c(\"Low\" = \"grey70\", \"Medium\" = \"#9ecae1\", \"High\" = \"#2c7fb8\")) +\n  labs(title = \"About 1 in 4 US workers is in a highly exposed job\",\n       x = \"AI exposure level\", y = \"Workers (millions)\",\n       caption = \"High = 0.5 or more, Medium = 0.25 to 0.5, Low = under 0.25\") +\n  theme_minimal() +\n  theme(legend.position = \"none\",\n        plot.title = element_text(face = \"bold\", size = 15),\n        panel.grid.major.x = element_blank())\n\n\n\n\n\n\n\n\n\n\n\nShow the code\nby_level |&gt;\n  mutate(workers = round(workers, 1),\n         median_wage = scales::dollar(median_wage)) |&gt;\n  knitr::kable(col.names = c(\"Exposure\", \"Occupations\", \"Workers (millions)\", \"Median wage\"))\n\n\n\n\n\nExposure\nOccupations\nWorkers (millions)\nMedian wage\n\n\n\n\nLow\n359\n57.4\n$50,305\n\n\nMedium\n261\n53.0\n$75,385\n\n\nHigh\n151\n33.3\n$78,760"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#are-better-paid-jobs-more-exposed",
+    "href": "Semester_Project/ai_and_jobs.html#are-better-paid-jobs-more-exposed",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Are better-paid jobs more exposed?",
+    "text": "Are better-paid jobs more exposed?\n\n\nShow the code\nggplot(jobs, aes(x = wage, y = exposure)) +\n  geom_point(aes(size = workers, color = level), alpha = 0.5) +\n  geom_smooth(method = \"lm\", color = \"black\", se = FALSE) +\n  scale_x_log10(labels = scales::dollar) +\n  scale_color_manual(values = c(\"Low\" = \"grey60\", \"Medium\" = \"#9ecae1\", \"High\" = \"#2c7fb8\")) +\n  scale_size(range = c(0.5, 8), guide = \"none\") +\n  labs(title = \"Higher-paying jobs tend to be more exposed to AI\",\n       subtitle = \"Each dot is one occupation, sized by number of workers\",\n       x = \"Median yearly wage (log scale)\", y = \"AI exposure (0 to 1)\", color = \"Exposure\") +\n  theme_minimal() +\n  theme(legend.position = \"top\",\n        plot.title = element_text(face = \"bold\", size = 15))\n\n\n\n\n\n\n\n\n\nThe line goes up. This is the opposite of earlier automation, where machines mostly replaced low-wage factory work. The jobs that need a college degree and a computer are the ones where AI can help the most."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#the-biggest-exposed-occupations",
+    "href": "Semester_Project/ai_and_jobs.html#the-biggest-exposed-occupations",
+    "title": "Will AI Take Our Jobs?",
+    "section": "The biggest exposed occupations",
+    "text": "The biggest exposed occupations\nAmong occupations with at least 100,000 workers, these are the 10 most exposed.\n\n\nShow the code\ntop10 &lt;- jobs |&gt;\n  filter(workers &gt;= 100000) |&gt;\n  arrange(desc(exposure)) |&gt;\n  slice(1:10)\n\nggplot(top10, aes(x = exposure, y = fct_reorder(title, exposure))) +\n  geom_col(fill = \"#2c7fb8\") +\n  geom_text(aes(label = paste0(round(workers / 1000), \"K workers\")),\n            hjust = 1.1, color = \"white\", size = 3.5) +\n  scale_y_discrete(labels = scales::label_wrap(35)) +\n  labs(title = \"Most exposed large occupations\",\n       x = \"AI exposure (0 to 1)\", y = NULL) +\n  theme_minimal() +\n  theme(plot.title = element_text(face = \"bold\", size = 15),\n        panel.grid.major.y = element_blank(),\n        panel.grid.minor = element_blank())\n\n\n\n\n\n\n\n\n\nCustomer service representatives stand out, with 2.6 million workers and an exposure of 0.7. Several of the others are business jobs: financial advisors, loan officers, wholesale sales reps, and public relations."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#what-this-means",
+    "href": "Semester_Project/ai_and_jobs.html#what-this-means",
+    "title": "Will AI Take Our Jobs?",
+    "section": "What this means",
+    "text": "What this means\nFor students like me, the fear has some basis. The fields business and analytics students go into are among the most exposed. More than half of the tasks in a typical business, finance, or computer job could be done or sped up by AI.\nBut exposure is not the same as losing your job. A score of 0.5 means AI could help with half of the tasks, not that half of the workers will be fired. In many of these jobs, AI could make each worker faster instead of replacing them. This data cannot tell which of those will happen.\nWhat I would do with this:\n\nStudents in exposed fields should learn to use AI tools well, since the tasks AI speeds up are exactly the ones employers will expect done faster.\nFocus on the parts of the job AI is weakest at: working with people, making judgment calls, and managing projects.\nUniversities could add AI skills to business and analytics programs instead of treating AI only as a cheating problem."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#limitations",
+    "href": "Semester_Project/ai_and_jobs.html#limitations",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Limitations",
+    "text": "Limitations\nAI is very new and is changing fast. The exposure scores are from 2023 and based on GPT-4, and newer models can do more, so some scores are probably too low now. The BLS data is a single snapshot from May 2025, so it shows where workers are, not whether jobs are disappearing. To see real job losses I would need several years of BLS data and to compare high- and low-exposure jobs before and after ChatGPT came out."
   },
   {
     "objectID": "Cleansing_Projects/project2.html",
@@ -370,5 +440,117 @@
     "crumbs": [
       "Full Stack"
     ]
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#question",
+    "href": "Semester_Project/ai_and_jobs.html#question",
+    "title": "Will AI Take Our Jobs?",
+    "section": "",
+    "text": "A lot of college students, including me, are afraid AI will replace the jobs we are studying for. I want to see which jobs are most exposed to AI, how many people work in them, and whether they pay more or less."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#wrangle",
+    "href": "Semester_Project/ai_and_jobs.html#wrangle",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Wrangle",
+    "text": "Wrangle\n\n\nCode\nexposure &lt;- exposure_raw |&gt;\n  filter(str_ends(`O*NET-SOC Code`, \".00\")) |&gt;\n  mutate(soc = str_sub(`O*NET-SOC Code`, 1, 7)) |&gt;\n  select(soc, exposure = human_rating_beta)\n\nbls &lt;- bls_raw |&gt;\n  filter(O_GROUP == \"detailed\") |&gt;\n  select(soc = OCC_CODE, job = OCC_TITLE, workers = TOT_EMP, wage = A_MEDIAN) |&gt;\n  mutate(workers = as.numeric(workers),\n         wage = as.numeric(wage))\n\njobs &lt;- inner_join(exposure, bls, by = \"soc\") |&gt;\n  mutate(level = case_when(\n    exposure &gt;= 0.5 ~ \"High\",\n    exposure &gt;= 0.25 ~ \"Medium\",\n    TRUE ~ \"Low\"))"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#most-exposed-jobs",
+    "href": "Semester_Project/ai_and_jobs.html#most-exposed-jobs",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Most exposed jobs",
+    "text": "Most exposed jobs\n\n\nCode\ntop10 &lt;- jobs |&gt;\n  filter(workers &gt;= 100000) |&gt;\n  arrange(desc(exposure)) |&gt;\n  head(10)\n\nggplot(top10, aes(x = exposure, y = reorder(job, exposure))) +\n  geom_col(fill = \"steelblue\") +\n  labs(title = \"Most exposed jobs with 100,000+ workers\",\n       x = \"AI exposure\", y = \"\") +\n  theme_minimal() +\n  theme(plot.title = element_text(face = \"bold\"))\n\n\n\n\n\n\n\n\n\nMany of these are office and business jobs, like customer service, secretaries, financial advisors and computer support."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#how-many-workers-are-exposed",
+    "href": "Semester_Project/ai_and_jobs.html#how-many-workers-are-exposed",
+    "title": "Will AI Take Our Jobs?",
+    "section": "How many workers are exposed",
+    "text": "How many workers are exposed\n\n\nCode\nby_level &lt;- jobs |&gt;\n  group_by(level) |&gt;\n  summarize(occupations = n(),\n            workers = sum(workers) / 1000000,\n            median_wage = median(wage, na.rm = TRUE))\n\nby_level\n\n\n# A tibble: 3 × 4\n  level  occupations workers median_wage\n  &lt;chr&gt;        &lt;int&gt;   &lt;dbl&gt;       &lt;dbl&gt;\n1 High           145    30.8       78240\n2 Low            358    57.5       50270\n3 Medium         245    51.8       75430\n\n\nCode\nggplot(by_level, aes(x = level, y = workers, fill = level)) +\n  geom_col() +\n  labs(title = \"Workers by AI exposure level\",\n       x = \"Exposure level\", y = \"Workers (millions)\") +\n  theme_minimal() +\n  theme(legend.position = \"none\",\n        plot.title = element_text(face = \"bold\"))\n\n\n\n\n\n\n\n\n\nAbout 31 million workers, a little more than 1 in 5, are in highly exposed jobs (High = AI can help with half or more of the tasks)."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#do-better-paid-jobs-have-more-exposure",
+    "href": "Semester_Project/ai_and_jobs.html#do-better-paid-jobs-have-more-exposure",
+    "title": "Will AI Take Our Jobs?",
+    "section": "Do better-paid jobs have more exposure?",
+    "text": "Do better-paid jobs have more exposure?\n\n\nCode\nggplot(jobs, aes(x = wage, y = exposure, color = level)) +\n  geom_point(alpha = 0.5) +\n  geom_smooth(method = \"lm\", color = \"black\") +\n  labs(title = \"Higher-paying jobs are more exposed to AI\",\n       x = \"Median yearly wage ($)\", y = \"AI exposure\") +\n  theme_minimal() +\n  theme(legend.position = \"top\",\n        plot.title = element_text(face = \"bold\"))\n\n\n\n\n\n\n\n\n\nThe line goes up, so jobs that pay more tend to be more exposed. The median wage for high-exposure jobs is about $78,000, compared with $50,000 for low-exposure jobs."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#conclusion",
+    "href": "Semester_Project/ai_and_jobs.html#conclusion",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Conclusion",
+    "text": "Conclusion\nThe data partly supports the fear. Since ChatGPT came out, job postings dropped in every sector I looked at, and they dropped a bit more where AI is most useful. Data & Analytics, the field closest to my major, had the biggest drop of all.\nBut AI is not the only reason. Hiring was unusually high in 2022 and has been cooling down everywhere, including in jobs AI can’t do, like construction and nursing. These datasets can’t separate the effect of AI from the rest of the economy.\nWhat I take from this as a student: the jobs most exposed to AI are getting more competitive, so it makes sense to learn to use AI tools well and to build skills AI is weak at, like working with people and managing projects.\nLimitations: I matched each Indeed sector to only one occupation, and a sector has many jobs. Job postings are not the same as jobs, and the AI scores are from 2023 and 2024 while AI keeps changing fast."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#why-i-chose-this-topic",
+    "href": "Semester_Project/ai_and_jobs.html#why-i-chose-this-topic",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "",
+    "text": "A lot of college students, including me, are afraid AI will replace the jobs we are studying for. You hear it in class, on LinkedIn and in the news. Most of it is opinion, so I wanted to look at real data.\nMy question: since ChatGPT came out in November 2022, have job postings dropped more in fields where AI is most useful?"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#the-data",
+    "href": "Semester_Project/ai_and_jobs.html#the-data",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "The data",
+    "text": "The data\nI used three datasets. I found the first one during the Data Search task earlier in the semester. For the other two, I looked for data from big companies or research teams so I could trust it. I also tried BLS and FRED, but I couldn’t get them to download in R. All three files I used are CSVs on GitHub, so R reads them straight from the link.\nIndeed job postings. Indeed’s research team counts job postings every day in 47 sectors, starting February 1, 2020. Each row has a date, a sector name, and an index. The index compares postings to February 1, 2020, so 100 means the same as that day and 80 means 20% fewer. There’s also a column that says if the number is total postings or only new ones. I use this to measure hiring.\nMicrosoft AI scores (2025). Microsoft looked at about 200,000 Bing Copilot conversations to see what work people use AI for. Each of the 785 jobs in the file has an occupation code, a job title, and a score from 0 to about 0.5. A higher score means people use AI more for that job’s tasks.\nGPTs are GPTs (2023). Researchers from OpenAI and the University of Pennsylvania rated 923 jobs on how much of the work ChatGPT could help with. The file has the occupation code, the job title, and a few versions of the score. I use the main one, human_rating_beta. I only use this file to check that the Microsoft score makes sense.\n\nlibrary(tidyverse)\n\npostings_raw &lt;- read_csv(\"https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/US/job_postings_by_sector_US.csv\")\nmicrosoft_raw &lt;- read_csv(\"https://raw.githubusercontent.com/microsoft/working-with-ai/main/ai_applicability_scores.csv\")\ngpt_raw &lt;- read_csv(\"https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv\")"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#do-the-two-ai-scores-agree",
+    "href": "Semester_Project/ai_and_jobs.html#do-the-two-ai-scores-agree",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Do the two AI scores agree?",
+    "text": "Do the two AI scores agree?\n\nggplot(scores, aes(x = gpt_score, y = ai_score)) +\n  geom_point(alpha = 0.3) +\n  geom_smooth(method = \"lm\", se = FALSE) +\n  labs(title = \"The two AI scores mostly agree\",\n       x = \"GPT score (2023)\", y = \"Microsoft score (2024)\") +\n  theme_minimal()\n\n\n\n\n\n\n\ncor(scores$ai_score, scores$gpt_score)\n\n[1] 0.7508712\n\n\nThey agree pretty well. The correlation is 0.75. The jobs experts expected AI to affect in 2023 are mostly the same jobs people were using Copilot for in 2024. So I felt OK using the Microsoft score for the rest of the project."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#job-postings-over-time",
+    "href": "Semester_Project/ai_and_jobs.html#job-postings-over-time",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Job postings over time",
+    "text": "Job postings over time\n\nby_group &lt;- postings |&gt;\n  inner_join(sectors, by = \"sector\") |&gt;\n  group_by(date, ai_group) |&gt;\n  summarize(index = mean(index))\n\nggplot(by_group, aes(x = date, y = index, color = ai_group)) +\n  geom_line() +\n  geom_vline(xintercept = as.Date(\"2022-11-30\"), linetype = \"dashed\") +\n  labs(title = \"Job postings by AI group (dashed line = ChatGPT launch)\",\n       x = \"\", y = \"Postings (Feb 2020 = 100)\", color = \"\") +\n  theme_minimal() +\n  theme(legend.position = \"top\")\n\n\n\n\n\n\n\n\nBoth groups went up a lot in 2021 and 2022 as the economy came back from COVID. Both started going down in mid-2022, before ChatGPT came out, so AI can’t explain everything. Interest rates went up and a lot of tech companies had layoffs around then too. After the launch, though, the High AI use line falls faster and stays below the other one."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#which-sectors-dropped-the-most",
+    "href": "Semester_Project/ai_and_jobs.html#which-sectors-dropped-the-most",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Which sectors dropped the most?",
+    "text": "Which sectors dropped the most?\n\nggplot(change, aes(x = pct_change, y = reorder(sector, pct_change), fill = ai_group)) +\n  geom_col() +\n  labs(title = \"Change in job postings since ChatGPT came out\",\n       x = \"% change, Nov 2022 to now\", y = \"\", fill = \"\") +\n  theme_minimal() +\n  theme(legend.position = \"top\")\n\n\n\n\n\n\n\nchange |&gt;\n  group_by(ai_group) |&gt;\n  summarize(avg_change = mean(pct_change))\n\n# A tibble: 2 × 2\n  ai_group    avg_change\n  &lt;chr&gt;            &lt;dbl&gt;\n1 High AI use      -35.3\n2 Low AI use       -30.9\n\n\nEvery sector has fewer postings now than in November 2022. High AI use sectors dropped about 35% on average, and low AI use sectors about 31%. Data & Analytics, the closest field to my major, dropped the most, about 55%. Media & Communications was second. Software Development, the example I started with, dropped about 43%. Accounting surprised me because it dropped a lot even with a low AI score. Mechanical Engineering did the opposite: high score, almost no change."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#why-this-topic",
+    "href": "Semester_Project/ai_and_jobs.html#why-this-topic",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "",
+    "text": "A lot of students worry that AI will take their jobs. I hear it often on campus. Many entry-level jobs are made of tasks AI is already good at, like writing, organizing data, answering customer questions, and writing code.\nProgramming is a good example. For a long time, coding was seen as one of the hardest and safest jobs to get into. Now it’s one of the first areas where AI is doing a big part of the work. If that can happen to programming, it can happen to other fields too.\nNobody knows yet which jobs AI will replace and which ones it will only change. But as students, we need to know the job market is going to change. If we keep studying and learn to use these tools, we can keep up. If we ignore them, we can fall behind.\nI’m studying Business Analytics, and AI can already write SQL and make charts, so I wanted to see what the data says.\nMy question: since ChatGPT came out in November 2022, did job postings drop more in the fields where AI is most useful?"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#cleaning-the-data",
+    "href": "Semester_Project/ai_and_jobs.html#cleaning-the-data",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "Cleaning the data",
+    "text": "Cleaning the data\nIndeed has two numbers for each sector each day. I only need total postings.\n\npostings &lt;- postings_raw |&gt;\n  filter(variable == \"total postings\") |&gt;\n  select(date, sector = display_name, index = indeed_job_postings_index)\n\nThe GPT file uses longer codes, like “15-2051.00”. I keep the ones ending in “.00”, which is the main job, and cut the code to 7 characters so it matches the Microsoft file. Then I join the two.\n\nmicrosoft &lt;- microsoft_raw |&gt;\n  select(soc = `SOC Code`, job = title, ai_score = ai_applicability_score)\n\ngpt &lt;- gpt_raw |&gt;\n  filter(str_ends(`O*NET-SOC Code`, \".00\")) |&gt;\n  mutate(soc = str_sub(`O*NET-SOC Code`, 1, 7)) |&gt;\n  select(soc, gpt_score = human_rating_beta)\n\nscores &lt;- inner_join(microsoft, gpt, by = \"soc\")\n\nThis is my hand-made list of sectors and jobs, plus the High/Low groups.\n\nsector_soc &lt;- tribble(\n  ~sector,                      ~soc,\n  \"Data & Analytics\",           \"15-2051\",  # Data Scientists\n  \"Software Development\",       \"15-1252\",  # Software Developers\n  \"Marketing\",                  \"13-1161\",  # Market Research Analysts\n  \"Customer Service\",           \"43-4051\",  # Customer Service Reps\n  \"Accounting\",                 \"13-2011\",  # Accountants\n  \"Administrative Assistance\",  \"43-6014\",  # Secretaries\n  \"Human Resources\",            \"13-1071\",  # HR Specialists\n  \"Media & Communications\",     \"27-3031\",  # Public Relations\n  \"Nursing\",                    \"29-1141\",  # Registered Nurses\n  \"Construction\",               \"47-2061\",  # Construction Laborers\n  \"Mechanical Engineering\",     \"17-2141\",  # Mechanical Engineers\n  \"Food Preparation & Service\", \"35-2014\",  # Cooks\n  \"Driving\",                    \"53-3032\",  # Truck Drivers\n  \"Cleaning & Sanitation\",      \"37-2011\"   # Janitors\n)\n\nsectors &lt;- sector_soc |&gt;\n  left_join(scores, by = \"soc\") |&gt;\n  mutate(ai_group = if_else(ai_score &gt;= 0.25, \"High AI use\", \"Low AI use\"))\n\nNow the before and after for each sector.\n\nbefore &lt;- postings |&gt;\n  filter(date == \"2022-11-30\") |&gt;\n  select(sector, before = index)\n\nnow &lt;- postings |&gt;\n  filter(date == max(date)) |&gt;\n  select(sector, now = index)\n\nchange &lt;- before |&gt;\n  inner_join(now, by = \"sector\") |&gt;\n  inner_join(sectors, by = \"sector\") |&gt;\n  mutate(pct_change = (now - before) / before * 100) |&gt;\n  arrange(pct_change)"
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#what-i-take-from-this",
+    "href": "Semester_Project/ai_and_jobs.html#what-i-take-from-this",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "What I take from this",
+    "text": "What I take from this\nThe fear makes sense, but it’s not the whole story. Hiring went down in every sector after 2022, even in jobs AI can’t do, like construction and nursing. It went down a little more in the jobs where AI is most useful, and Data & Analytics was hit the hardest. With this data I can’t tell how much of that is AI and how much is the economy.\nWhat I take from it is that jobs close to AI are getting more competitive. I’d rather learn to use these tools well than ignore them. I also want to focus on things AI isn’t good at, like working with people and running projects. That’s the direction I want to go anyway.\nThis project has some limits. I matched each sector to only one job. Job postings are not the same as actual jobs. And the AI scores are from 2023 and 2024, which is already old with how fast AI is changing."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#how-i-did-the-analysis",
+    "href": "Semester_Project/ai_and_jobs.html#how-i-did-the-analysis",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "How I did the analysis",
+    "text": "How I did the analysis\nThese are the steps I followed:\n\nMeasure hiring and AI use. Job postings measure hiring. The Microsoft score measures AI use.\nCheck the AI score. I joined the Microsoft and GPT scores by occupation code and checked if they agree. If two different studies rank jobs in a similar way, the score is more reliable.\nConnect sectors to occupations. Indeed uses sectors and the AI scores use occupation codes, so there is no shared column to join on. I picked 14 sectors and matched each one by hand to one occupation, for example “Nursing” to Registered Nurses. I included both office jobs and hands-on jobs.\nMake two groups. Sectors with a Microsoft score of 0.25 or higher are “High AI use”, and the rest are “Low AI use”. About 75% of all 785 occupations score below 0.25, so “High” is roughly the top quarter. This gave me 7 sectors in each group.\nCompare before and after. I compared postings on November 30, 2022 (the day ChatGPT came out) with the latest date in the data, and calculated the percent change for each sector.\nMake the charts. A line chart shows the average of each group over time, and a bar chart shows the change in each sector."
+  },
+  {
+    "objectID": "Semester_Project/ai_and_jobs.html#how-i-did-it",
+    "href": "Semester_Project/ai_and_jobs.html#how-i-did-it",
+    "title": "Is AI Hurting the Jobs College Students Want?",
+    "section": "How I did it",
+    "text": "How I did it\nFirst I checked if the Microsoft and GPT scores agree. If two different studies rank jobs about the same way, I can trust the score more.\nThe tricky part was connecting the files. Indeed uses sectors, and the AI files use occupation codes, so there’s no column they share. I picked 14 sectors and matched each one by hand to the job that fits it best, like Nursing to Registered Nurses. I picked a mix of office jobs and hands-on jobs.\nThen I split the sectors into two groups. If the Microsoft score is 0.25 or higher, the sector is “High AI use”. That’s about the top quarter of all jobs, and it gave me 7 sectors in each group.\nLast, I compared postings on November 30, 2022, the day ChatGPT came out, with the latest day in the data."
   }
 ]

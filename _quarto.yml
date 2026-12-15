@@ -26,6 +26,8 @@ website:
         file: index.qmd
       - text: "My Resume"
         file: resume.qmd
+      - text: "Semester Project"
+        file: Semester_Project/ai_and_jobs.qmd
       - text: "Data Cleansing"
         file: cleansing.qmd
       - text: "Data Exploration"
